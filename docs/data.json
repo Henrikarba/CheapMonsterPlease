@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:18:59+00:00",
+ "updated": "2026-12-09T17:45:37+00:00",
  "sources": [
   {
    "adapter": "rimi",
@@ -11,19 +11,19 @@
     "cola": 7
    },
    "detail": null,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "adapter": "selver",
    "store": "Selver",
    "status": "ok",
-   "count": 21,
+   "count": 19,
    "counts": {
-    "monster": 11,
+    "monster": 9,
     "cola": 10
    },
    "detail": null,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "adapter": "maxima",
@@ -35,7 +35,7 @@
     "cola": 0
    },
    "detail": null,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   }
  ],
  "items": [
@@ -54,7 +54,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.282,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -71,7 +71,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.425,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -88,7 +88,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.475,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -105,7 +105,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.593,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -122,7 +122,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.593,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -139,7 +139,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 1.98,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -156,7 +156,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.98,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -173,7 +173,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.988,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -190,7 +190,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 2.015,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -207,7 +207,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.18,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -224,7 +224,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.18,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -241,7 +241,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.18,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -258,7 +258,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.18,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -275,7 +275,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.18,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -292,7 +292,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.18,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -309,7 +309,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -326,41 +326,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-08T15:18:59+00:00"
-  },
-  {
-   "store": "Selver",
-   "name": "Energiajook Energy Zero, MONSTER, 500 ml",
-   "price": 1.69,
-   "url": "https://www.selver.ee/energiajook-energy-zero-monster-500-ml",
-   "image": "/5/0/5061013940160.jpg",
-   "loyalty_price": 1.19,
-   "volume_l": 0.5,
-   "ext_id": "T000081809",
-   "flavour": "Zero Sugar",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.38,
-   "seen_at": "2026-12-08T15:18:59+00:00"
-  },
-  {
-   "store": "Selver",
-   "name": "Energiajook Ultra Rosa Zero, MONSTER, 500 ml",
-   "price": 1.69,
-   "url": "https://www.selver.ee/energiajook-ultra-rosa-zero-monster-500-ml",
-   "image": "/5/0/5061013942218.jpg",
-   "loyalty_price": 1.19,
-   "volume_l": 0.5,
-   "ext_id": "T000082046",
-   "flavour": "Ultra Rosá",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.38,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -377,7 +343,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -394,7 +360,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -411,7 +377,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -428,7 +394,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 2.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -445,7 +411,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 2.52,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -462,7 +428,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 2.95,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -479,7 +445,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.095,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -496,7 +462,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.095,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -513,7 +479,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.237,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -530,7 +496,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.237,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -547,7 +513,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 3.303,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -564,7 +530,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 3.402,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -581,7 +547,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -598,7 +564,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -615,7 +581,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -632,7 +598,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -649,7 +615,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -666,7 +632,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -683,7 +649,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Selver",
@@ -700,7 +666,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 3.723,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -717,7 +683,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 3.909,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   },
   {
    "store": "Rimi",
@@ -734,7 +700,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 4.091,
-   "seen_at": "2026-12-08T15:18:59+00:00"
+   "seen_at": "2026-12-09T17:45:37+00:00"
   }
  ]
 }
