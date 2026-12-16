@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:36:07+00:00",
+ "updated": "2026-12-16T00:09:00+00:00",
  "sources": [
   {
    "adapter": "rimi",
@@ -11,7 +11,7 @@
     "cola": 7
    },
    "detail": null,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "adapter": "selver",
@@ -23,7 +23,7 @@
     "cola": 10
    },
    "detail": null,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "adapter": "maxima",
@@ -35,26 +35,26 @@
     "cola": 0
    },
    "detail": null,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   }
  ],
  "items": [
   {
    "store": "Rimi",
-   "name": "Karastusjook Coca-Cola 0,85l",
-   "price": 1.09,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-0-85l/p/1375088",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1375088_PCE_EE",
+   "name": "Karastusjook Coca-Cola 2l",
+   "price": 1.99,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-2l/p/1353351",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1353351_PCE_EE",
    "loyalty_price": null,
-   "volume_l": 0.85,
+   "volume_l": 2.0,
    "ext_id": "",
    "flavour": "Coca-Cola pudel",
    "zero_sugar": false,
    "deal": "",
    "any_flavour": false,
    "product": "cola",
-   "per_litre": 1.282,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "per_litre": 0.995,
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -71,24 +71,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.425,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Karastusjook Coca-Cola 2l",
-   "price": 2.95,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-2l/p/1353351",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1353351_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 2.0,
-   "ext_id": "",
-   "flavour": "Coca-Cola pudel",
-   "zero_sugar": false,
-   "deal": "",
-   "any_flavour": false,
-   "product": "cola",
-   "per_litre": 1.475,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -105,7 +88,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.593,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -122,7 +105,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.593,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -139,7 +122,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 1.98,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -156,7 +139,24 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.98,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Karastusjook Coca-Cola 0,85l",
+   "price": 1.69,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-0-85l/p/1375088",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1375088_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.85,
+   "ext_id": "",
+   "flavour": "Coca-Cola pudel",
+   "zero_sugar": false,
+   "deal": "",
+   "any_flavour": false,
+   "product": "cola",
+   "per_litre": 1.988,
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -173,126 +173,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 1.988,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Karastusjook Coca-Cola 6x0,33l purk",
-   "price": 3.99,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-6x0-33l-purk/p/1350647",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1350647_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 1.98,
-   "ext_id": "",
-   "flavour": "Coca-Cola 6-pakk",
-   "zero_sugar": false,
-   "deal": "",
-   "any_flavour": false,
-   "product": "cola",
-   "per_litre": 2.015,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Energiajook Monster Ultra Strawb. Dreams 0,5l",
-   "price": 1.09,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-ultra-strawb-dreams-0-5l/p/1375080",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1375080_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 0.5,
-   "ext_id": "",
-   "flavour": "Ultra Strawberry",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.18,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Energiajook Monster Green Zero mag.ain. 0,5l",
-   "price": 1.09,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-green-zero-mag-ain-0-5l/p/1374017",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1374017_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 0.5,
-   "ext_id": "",
-   "flavour": "Zero Sugar",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.18,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Energiajook Monster Ultra Rosa mag.ain. 0,5l",
-   "price": 1.09,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-ultra-rosa-mag-ain-0-5l/p/1374656",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1374656_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 0.5,
-   "ext_id": "",
-   "flavour": "Ultra Rosá",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.18,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Energiajook Monster Ultra Gold magusain. 0,5l",
-   "price": 1.09,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-ultra-gold-magusain-0-5l/p/1373404",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1373404_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 0.5,
-   "ext_id": "",
-   "flavour": "Ultra Gold",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.18,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "En.j. Monster Ultra Lando Norris m.ain. 0,5l",
-   "price": 1.09,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/en-j-monster-ultra-lando-norris-m-ain-0-5l/p/1375816",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1375816_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 0.5,
-   "ext_id": "",
-   "flavour": "Lando Norris",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.18,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Energiajook Monster Rossi Zero VR46 m.a. 0,5l",
-   "price": 1.09,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-rossi-zero-vr46-m-a-0-5l/p/1376289",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1376289_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 0.5,
-   "ext_id": "",
-   "flavour": "The Doctor",
-   "zero_sugar": true,
-   "deal": "",
-   "any_flavour": false,
-   "product": "monster",
-   "per_litre": 2.18,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -309,7 +190,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -326,7 +207,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -343,7 +224,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -360,7 +241,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -377,7 +258,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 2.38,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -394,7 +275,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 2.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -411,7 +292,24 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 2.52,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Karastusjook Coca-Cola 0,33l prk",
+   "price": 0.85,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-0-33l-prk/p/1351912",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1351912_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.33,
+   "ext_id": "",
+   "flavour": "Coca-Cola purk",
+   "zero_sugar": false,
+   "deal": "",
+   "any_flavour": false,
+   "product": "cola",
+   "per_litre": 2.576,
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -428,7 +326,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 2.95,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -445,7 +343,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.095,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -462,7 +360,24 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.095,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Karastusjook Coca-Cola 6x0,33l purk",
+   "price": 6.19,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-6x0-33l-purk/p/1350647",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1350647_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 1.98,
+   "ext_id": "",
+   "flavour": "Coca-Cola 6-pakk",
+   "zero_sugar": false,
+   "deal": "",
+   "any_flavour": false,
+   "product": "cola",
+   "per_litre": 3.126,
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -479,7 +394,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.237,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -496,7 +411,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.237,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -513,7 +428,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 3.303,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -530,7 +445,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 3.402,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -547,7 +462,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -564,7 +479,109 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Energiajook Monster Ultra Strawb. Dreams 0,5l",
+   "price": 1.75,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-ultra-strawb-dreams-0-5l/p/1375080",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1375080_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.5,
+   "ext_id": "",
+   "flavour": "Ultra Strawberry",
+   "zero_sugar": true,
+   "deal": "",
+   "any_flavour": false,
+   "product": "monster",
+   "per_litre": 3.5,
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Energiajook Monster Green Zero mag.ain. 0,5l",
+   "price": 1.75,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-green-zero-mag-ain-0-5l/p/1374017",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1374017_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.5,
+   "ext_id": "",
+   "flavour": "Zero Sugar",
+   "zero_sugar": true,
+   "deal": "",
+   "any_flavour": false,
+   "product": "monster",
+   "per_litre": 3.5,
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Energiajook Monster Ultra Rosa mag.ain. 0,5l",
+   "price": 1.75,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-ultra-rosa-mag-ain-0-5l/p/1374656",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1374656_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.5,
+   "ext_id": "",
+   "flavour": "Ultra Rosá",
+   "zero_sugar": true,
+   "deal": "",
+   "any_flavour": false,
+   "product": "monster",
+   "per_litre": 3.5,
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "En.j. Monster Ultra Lando Norris m.ain. 0,5l",
+   "price": 1.75,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/en-j-monster-ultra-lando-norris-m-ain-0-5l/p/1375816",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1375816_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.5,
+   "ext_id": "",
+   "flavour": "Lando Norris",
+   "zero_sugar": true,
+   "deal": "",
+   "any_flavour": false,
+   "product": "monster",
+   "per_litre": 3.5,
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Energiajook Monster Ultra Gold magusain. 0,5l",
+   "price": 1.75,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-ultra-gold-magusain-0-5l/p/1373404",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1373404_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.5,
+   "ext_id": "",
+   "flavour": "Ultra Gold",
+   "zero_sugar": true,
+   "deal": "",
+   "any_flavour": false,
+   "product": "monster",
+   "per_litre": 3.5,
+   "seen_at": "2026-12-16T00:09:00+00:00"
+  },
+  {
+   "store": "Rimi",
+   "name": "Energiajook Monster Rossi Zero VR46 m.a. 0,5l",
+   "price": 1.75,
+   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/energiajook/energiajook-monster-rossi-zero-vr46-m-a-0-5l/p/1376289",
+   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1376289_PCE_EE",
+   "loyalty_price": null,
+   "volume_l": 0.5,
+   "ext_id": "",
+   "flavour": "The Doctor",
+   "zero_sugar": true,
+   "deal": "",
+   "any_flavour": false,
+   "product": "monster",
+   "per_litre": 3.5,
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -581,7 +598,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -598,7 +615,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -615,7 +632,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -632,7 +649,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -649,7 +666,7 @@
    "any_flavour": false,
    "product": "monster",
    "per_litre": 3.5,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Selver",
@@ -666,24 +683,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 3.723,
-   "seen_at": "2026-12-14T20:36:07+00:00"
-  },
-  {
-   "store": "Rimi",
-   "name": "Karastusjook Coca-Cola 0,33l prk",
-   "price": 1.29,
-   "url": "https://www.rimi.ee/epood/ee/tooted/joogid/karastusjoogid/limonaad-karastusjook/karastusjook-coca-cola-0-33l-prk/p/1351912",
-   "image": "https://rimibaltic-res.cloudinary.com/image/upload/b_white,c_limit,dpr_auto,f_webp,h_216,q_1,w_216/d_ecommerce:backend-fallback.png/MAT_1351912_PCE_EE",
-   "loyalty_price": null,
-   "volume_l": 0.33,
-   "ext_id": "",
-   "flavour": "Coca-Cola purk",
-   "zero_sugar": false,
-   "deal": "",
-   "any_flavour": false,
-   "product": "cola",
-   "per_litre": 3.909,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   },
   {
    "store": "Rimi",
@@ -700,7 +700,7 @@
    "any_flavour": false,
    "product": "cola",
    "per_litre": 4.091,
-   "seen_at": "2026-12-14T20:36:07+00:00"
+   "seen_at": "2026-12-16T00:09:00+00:00"
   }
  ]
 }
